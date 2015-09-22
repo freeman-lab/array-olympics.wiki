@@ -1,0 +1,4 @@
+- Create an n x k array
+- Apply a function over k
+- Apply a function over n
+- Aggregate over n to yield a 1 x k array
