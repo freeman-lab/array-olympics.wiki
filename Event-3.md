@@ -1,0 +1,4 @@
+- Burrows–Wheeler transform, based on this [example](http://mikolalysenko.github.io/ndarray-presentation/#/5/1)
+- Generate all rotations of an 1 x k array (typically a string)
+- Sort rows
+- Select last column
