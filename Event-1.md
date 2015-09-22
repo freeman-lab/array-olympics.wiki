@@ -1,0 +1,3 @@
+- Create an n x k array
+- Apply a function over k
+- Aggregate over n to yield a 1 x k array
